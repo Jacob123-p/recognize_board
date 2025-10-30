@@ -1,0 +1,3 @@
+/home/jacob123/r/build/CMakeFiles/rebuild_cache.dir
+/home/jacob123/r/build/CMakeFiles/edit_cache.dir
+/home/jacob123/r/build/CMakeFiles/tjurm_tutorial.dir
